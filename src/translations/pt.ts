@@ -13,7 +13,7 @@ export const pt: Translations = {
       faq: 'Dúvidas Frequentes',
       scheduleAppointment: 'Agendar Consulta',
       milCuidados: 'Programa Mil Cuidados',
-      pneumopediatria: 'Pneumopediatria',
+      respiratorio: 'Cuidados respiratórios',
       sleepConsulting: 'Consultoria do Sono',
       prenatalConsultation: 'Consulta Pré-Natal',
       pediatricConsultation: 'Consulta Pediátrica',
@@ -54,7 +54,7 @@ export const pt: Translations = {
       about: {
         title: 'Olá! Sou a Dra. Fernanda',
         paragraph1: 'Médica pediatra apaixonada pela Saúde Infantil e mãe de um menino lindo que me ensina todos os dias sobre a jornada da maternidade.',
-        paragraph2: 'Minha missão é oferecer um cuidado completo, aliando minha formação em Pediatria, Terapia Intensiva e Pneumologia Pediátrica com a sensibilidade de quem entende os desafios das famílias.',
+        paragraph2: 'Minha missão é oferecer um cuidado completo, aliando minha formação em Pediatria e Terapia Intensiva Pediátrica com a sensibilidade de quem entende os desafios das famílias.',
         paragraph3: 'Acredito que acolhimento e paciência são fundamentais!',
         paragraph4: 'Atualmente atendo apenas consultas particulares, pois isso permite oferecer um atendimento mais personalizado e de qualidade, dedicando tempo e atenção a cada paciente.',
         knowMyStory: 'Conheça minha história',
@@ -87,8 +87,8 @@ export const pt: Translations = {
           description: 'Acompanhamento durante a gestação para orientar sobre os cuidados com o bebê, preparação para o parto e primeiros dias de vida.',
         },
         service7: {
-          title: 'Consulta em Pneumologia Pediátrica',
-          description: 'Avaliação especializada em doenças respiratórias da infância, incluindo asma, bronquiolite, pneumonias e outras condições pulmonares.',
+          title: 'Consulta para asma, chiado e tosse',
+          description: 'Avaliação pediátrica das doenças respiratórias da infância, incluindo asma, bronquiolite, pneumonias e outras condições pulmonares.',
         },
       },
       milCuidados: {
@@ -170,7 +170,7 @@ export const pt: Translations = {
         paragraph1: 'Olá! Sou Fernanda, médica pediatra apaixonada pela Saúde Infantil!',
         paragraph2: 'Vou contar um pouquinho sobre a minha trajetória:',
         paragraph3: 'Após minha graduação em Medicina pela Universidade São Francisco em 2009, decidi pelas especializações em Pediatria e Terapia Intensiva Pediátrica, concluídas em 2012 e 2014 respectivamente.',
-        paragraph4: 'Porém, sentia que faltava algo a mais na minha formação e busquei a Pneumologia Pediátrica, concluída em 2016, como complementação das atividades hospitalares que já realizava.',
+        paragraph4: 'Porém, sentia que faltava algo a mais na minha formação e busquei um treinamento em serviço em Pneumologia Pediátrica, concluído em 2016, como complementação das atividades hospitalares que já realizava.',
         paragraph5: 'Em 2020 ganhei o meu maior presente! Me tornei mãe de um menino lindo e saudável, que me ensina todos os dias que a Maternidade não está sobre o nosso controle e que acolhimento e paciência são fundamentais nessa caminhada!',
         paragraph6: 'Com o desafio da maternidade, veio também o interesse em me capacitar em uma das principais demandas das famílias com bebês pequenos: o sono infantil. Em 2022 me tornei consultora de Sono e Rotina do Bebê, visando agregar qualidade aos atendimentos em Pediatria.',
         paragraph7: 'Em 2025 realizei o sonho de ter meu próprio consultório, planejado com muito amor e carinho, para atender a todos com a maior qualidade e conforto!',
@@ -182,8 +182,8 @@ export const pt: Translations = {
         items: [
           'Graduação em Medicina pela Universidade São Francisco (USF).',
           'Residência Médica em Pediatria pelo Hospital Universitário São Francisco (HUSF), com Título de Especialista pela SBP e RQE 37669.',
-          'Residência Médica em Terapia Intensiva Pediátrica pela Universidade Estadual de Campinas (UNICAMP).',
-          'Programa de Treinamento em Serviço em Pneumologia Pediátrica pela Universidade Estadual de Campinas (UNICAMP).',
+          'Residência Médica em Terapia Intensiva Pediátrica pela Universidade Estadual de Campinas (UNICAMP), com RQE 37669-1.',
+          'Programa de Treinamento em Serviço em Pneumologia Pediátrica pela Universidade Estadual de Campinas (UNICAMP) – NÃO ESPECIALISTA nessa área.',
           'Capacitação em Sono e Rotina do Bebê pela Faculdade Brasília, ministrada pela Dra. Ana Bárbara Jannuzzi Lagoeiro.',
           'MBA em Gestão em Imunização Humana pela Faculdade Focus, ministrado pelo Dr. Rafael Tavares da Hora.',
         ],
@@ -312,7 +312,7 @@ export const pt: Translations = {
         professional: {
           title: 'Informações Profissionais',
           name: 'Dra. Fernanda Favali Kruger',
-          credentials: 'CRM-SP 140.995 | RQE 37669',
+          credentials: 'CRM-SP 140.995 | RQE 37669 (Pediatria) | RQE 37669-1 (Medicina Intensiva Pediátrica)',
         },
       },
       schedule: {
@@ -487,7 +487,7 @@ export const pt: Translations = {
         title: 'Áreas de Acompanhamento',
         description: 'O Programa Mil Cuidados oferece um acompanhamento completo e personalizado para crianças de todas as idades:',
         area1: { title: 'Puericultura', description: 'Acompanhamento do crescimento e desenvolvimento, orientações sobre alimentação, sono e cuidados gerais.' },
-        area2: { title: 'Pneumopediatria', description: 'Avaliação e tratamento especializado de doenças respiratórias, como asma, bronquiolite, pneumonias e alergias respiratórias.' },
+        area2: { title: 'Cuidados respiratórios', description: 'Avaliação e tratamento de doenças respiratórias, como asma, bronquiolite, pneumonias e alergias respiratórias.' },
         area3: { title: 'Sono e Rotina', description: 'Orientações personalizadas para estabelecer rotinas saudáveis de sono e hábitos para toda a família.' },
         area4: { title: 'Imunização', description: 'Acompanhamento completo da carteira de vacinação, com vacinas incluídas no programa conforme o pacote escolhido.' },
       },
@@ -513,14 +513,14 @@ export const pt: Translations = {
     },
     pneumologia: {
       hero: {
-        title: 'Pneumologia Pediátrica',
-        subtitle: 'Cuidado especializado para a saúde respiratória do seu filho',
-        description: 'Avaliação e tratamento de doenças respiratórias da infância com atendimento humanizado e especializado.',
+        title: 'Asma, chiado e tosse',
+        subtitle: 'Cuidado pediátrico para a saúde respiratória do seu filho',
+        description: 'Avaliação e tratamento de doenças respiratórias da infância com atendimento humanizado e sem pressa.',
       },
       consultation: {
-        title: 'Consulta em Pneumologia Pediátrica',
-        paragraph1: 'Com formação em Pneumologia Pediátrica pela UNICAMP, ofereço atendimento especializado para crianças com doenças respiratórias.',
-        paragraph2: 'A consulta em pneumopediatria é indicada para crianças que apresentam sintomas respiratórios recorrentes, como tosse persistente, chiado no peito, falta de ar, ou que já possuem diagnóstico de asma, bronquite ou outras condições pulmonares.',
+        title: 'Consulta para doenças respiratórias',
+        paragraph1: 'Sou pediatra (RQE 37669) e intensivista pediátrica (RQE 37669-1). Também fiz treinamento em serviço em Pneumologia Pediátrica na UNICAMP (NÃO ESPECIALISTA nessa área).',
+        paragraph2: 'A consulta é indicada para crianças que apresentam sintomas respiratórios recorrentes, como tosse persistente, chiado no peito, falta de ar, ou que já possuem diagnóstico de asma, bronquite ou outras condições pulmonares.',
         paragraph3: 'O objetivo é oferecer um diagnóstico preciso e um tratamento adequado, garantindo melhor qualidade de vida para a criança e tranquilidade para a família.',
       },
       conditions: {
@@ -542,10 +542,10 @@ export const pt: Translations = {
       },
       cta: {
         title: 'Seu filho precisa de avaliação respiratória?',
-        description: 'Entre em contato pelo WhatsApp para agendar uma consulta de pneumologia pediátrica.',
+        description: 'Entre em contato pelo WhatsApp para agendar uma consulta.',
         button: 'Agendar pelo WhatsApp',
-        finalTitle: 'Cuidado especializado para a saúde respiratória',
-        finalDescription: 'A Pneumologia Pediátrica oferece diagnóstico e tratamento especializado para garantir que seu filho respire melhor e tenha mais qualidade de vida.',
+        finalTitle: 'Cuidado pediátrico para a saúde respiratória',
+        finalDescription: 'Diagnóstico, tratamento e acompanhamento para ajudar seu filho a respirar melhor.',
         finalButton: 'Agendar Consulta pelo WhatsApp',
       },
     },

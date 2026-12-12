@@ -16,7 +16,7 @@ const Services = () => {
   const pt = language === 'pt';
 
   const otherServices = [
-    { tag: pt ? 'Asma · bronquiolite · chiado' : 'Asthma · bronchiolitis · wheezing', title: s.service7?.title, description: s.service7?.description, to: '/pneumologia' },
+    { tag: pt ? 'Cuidados respiratórios' : 'Respiratory care', title: s.service7?.title, description: s.service7?.description, to: '/pneumologia' },
     { tag: pt ? 'Gestação' : 'Pregnancy', title: s.service6?.title, description: s.service6?.description, to: '/consulta-pre-natal' },
     { tag: pt ? 'Bebês e famílias' : 'Babies and families', title: s.service3.title, description: s.service3.description, to: '/consultoria-sono' },
     { tag: pt ? 'Programa' : 'Program', title: h.milCuidados || 'Programa Mil Cuidados', description: s.service5.description, to: '/mil-cuidados' },

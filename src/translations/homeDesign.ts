@@ -30,7 +30,7 @@ export const homeDesign: Record<Language, HomeDesignCopy> = {
     services: {
       eyebrow: 'Atendimentos',
       title: 'Como posso cuidar da sua família',
-      subtitle: 'Da gestação à pré-adolescência, com uma pediatra que também é especialista em pulmão e sono infantil.',
+      subtitle: 'Da gestação à pré-adolescência, com cuidado também para a respiração e o sono.',
       tag: 'Programa',
       who: ['Gestação', '0 a 12 anos', 'Asma · bronquiolite · chiado', 'Bebês e famílias', 'No mesmo endereço'],
       milVacinasTitle: 'Vacinação na Mil Vacinas',
@@ -41,8 +41,8 @@ export const homeDesign: Record<Language, HomeDesignCopy> = {
       timeline: [
         { year: '2009', title: 'Medicina', detail: 'Universidade São Francisco' },
         { year: '2012', title: 'Pediatria', detail: 'HUSF, título SBP (RQE 37669)' },
-        { year: '2014', title: 'Terapia Intensiva Pediátrica', detail: 'UNICAMP' },
-        { year: '2016', title: 'Pneumologia Pediátrica', detail: 'UNICAMP' },
+        { year: '2014', title: 'Terapia Intensiva Pediátrica', detail: 'UNICAMP (RQE 37669-1)' },
+        { year: '2016', title: 'Treinamento em Pneumologia Pediátrica', detail: 'UNICAMP · NÃO ESPECIALISTA' },
         { year: '2022', title: 'Consultoria do sono', detail: 'sono e rotina do bebê' },
         { year: '2025', title: 'Consultório próprio', detail: 'e MBA em Imunização Humana' },
       ],
@@ -82,7 +82,7 @@ export const homeDesign: Record<Language, HomeDesignCopy> = {
     services: {
       eyebrow: 'Services',
       title: 'How I can care for your family',
-      subtitle: 'From pregnancy to pre-adolescence, with a pediatrician who is also a specialist in children’s lungs and sleep.',
+      subtitle: 'From pregnancy to pre-adolescence, with care for breathing and sleep too.',
       tag: 'Program',
       who: ['Pregnancy', '0 to 12 years', 'Asthma · bronchiolitis · wheezing', 'Babies and families', 'Same address'],
       milVacinasTitle: 'Vaccination at Mil Vacinas',
@@ -93,8 +93,8 @@ export const homeDesign: Record<Language, HomeDesignCopy> = {
       timeline: [
         { year: '2009', title: 'Medicine', detail: 'Universidade São Francisco' },
         { year: '2012', title: 'Pediatrics', detail: 'HUSF, SBP board certification (RQE 37669)' },
-        { year: '2014', title: 'Pediatric Intensive Care', detail: 'UNICAMP' },
-        { year: '2016', title: 'Pediatric Pulmonology', detail: 'UNICAMP' },
+        { year: '2014', title: 'Pediatric Intensive Care', detail: 'UNICAMP (RQE 37669-1)' },
+        { year: '2016', title: 'Pediatric Pulmonology training', detail: 'UNICAMP · NOT A SPECIALIST' },
         { year: '2022', title: 'Sleep consulting', detail: 'baby sleep and routine' },
         { year: '2025', title: 'Own practice', detail: 'and MBA in Human Immunization' },
       ],

@@ -8,7 +8,7 @@ const roseButton =
 
 const Pneumologia = () => {
   const { t, language } = useLanguage();
-  const whatsappUrl = "https://wa.me/5511994077447?text=Olá!%20Eu%20vim%20pelo%20site%20da%20Dra%20Fernanda.%20Gostaria%20de%20agendar%20uma%20consulta%20de%20Pneumologia%20Pediátrica.";
+  const whatsappUrl = "https://wa.me/5511994077447?text=Olá!%20Eu%20vim%20pelo%20site%20da%20Dra%20Fernanda.%20Gostaria%20de%20agendar%20uma%20consulta%20sobre%20asma,%20chiado%20ou%20tosse.";
   const p = t.pages.pneumologia;
   const pt = language === 'pt';
 
@@ -28,7 +28,7 @@ const Pneumologia = () => {
         <section className="overflow-hidden bg-gradient-to-b from-brand-sage to-brand-paper">
           <div className="container mx-auto grid items-center gap-10 px-4 py-12 lg:grid-cols-[1.1fr_.9fr] lg:gap-16 lg:px-12 lg:py-20">
             <div className="text-center lg:text-left">
-              <span className="eyebrow">{pt ? 'Asma · bronquiolite · chiado' : 'Asthma · bronchiolitis · wheezing'}</span>
+              <span className="eyebrow">{pt ? 'Cuidados respiratórios' : 'Respiratory care'}</span>
               <h1 className="mt-3 text-[34px] font-normal leading-[1.08] text-brand-tealDeep lg:text-[52px]">
                 {p.hero.title}
               </h1>
@@ -61,7 +61,7 @@ const Pneumologia = () => {
         <section className="py-16 lg:py-24">
           <div className="container mx-auto grid gap-10 px-4 lg:grid-cols-[1fr_1fr] lg:gap-16 lg:px-12">
             <div>
-              <span className="eyebrow">{pt ? 'Formação pela UNICAMP' : 'Trained at UNICAMP'}</span>
+              <span className="eyebrow">{pt ? 'Com a Dra. Fernanda' : 'With Dr. Fernanda'}</span>
               <h2 className="mb-5 mt-2.5 text-[30px] font-normal leading-[1.1] text-brand-tealDeep lg:text-[42px]">
                 {p.consultation.title}
               </h2>

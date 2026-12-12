@@ -20,11 +20,11 @@ export const ROUTE_META: Record<string, PageMeta> = {
   '/': DEFAULT_META,
   '/sobre-mim': {
     title: 'Dra. Fernanda Favali Kruger – CRM-SP 140.995, RQE 37669',
-    description: 'Pediatra (título SBP) e intensivista pediátrica (UNICAMP), com formação em Pneumologia Pediátrica, consultoria do sono e MBA em Imunização.',
+    description: 'Pediatra (título SBP, RQE 37669) e intensivista pediátrica (UNICAMP, RQE 37669-1), com formação em consultoria do sono e MBA em Imunização.',
   },
   '/servicos': {
     title: 'Consultas e serviços pediátricos no Paraíso, SP',
-    description: 'Consulta particular, puericultura, pneumologia pediátrica, consulta pré-natal pediátrica, sono infantil e vacinação. Agendamento pelo WhatsApp.',
+    description: 'Consulta particular, puericultura, cuidados respiratórios, consulta pré-natal pediátrica, sono infantil e vacinação. Agendamento pelo WhatsApp.',
   },
   '/vacinacao': {
     title: 'Vacinação infantil no Paraíso (SP) – Mil Vacinas',
@@ -35,8 +35,8 @@ export const ROUTE_META: Record<string, PageMeta> = {
     description: 'Programa de acompanhamento integral com consultas pediátricas e vacinação para cuidar da saúde da sua criança em todas as fases.',
   },
   '/pneumologia': {
-    title: 'Pneumopediatra no Paraíso (SP) – asma, chiado e tosse',
-    description: 'Avaliação de asma, bronquiolite, chiado, tosse crônica e pneumonias de repetição em crianças, com pneumologista pediátrica.',
+    title: 'Asma, chiado e tosse em crianças – pediatra no Paraíso (SP)',
+    description: 'Avaliação de asma, bronquiolite, chiado, tosse crônica e pneumonias de repetição em crianças, com pediatra no Paraíso, em São Paulo.',
   },
   '/consultoria-sono': {
     title: 'Consultoria do sono infantil em São Paulo',
