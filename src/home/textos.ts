@@ -11,6 +11,8 @@ interface Textos {
   fotoAlt: string;
   ampliar: string;
   fechar: string;
+  proxima: string;
+  inicio: string;
   caminho: [string, string, string];
   minutos: string;
   avaliacoes: number[];
@@ -39,6 +41,8 @@ export const textos: Record<Language, Textos> = {
     fotoAlt: 'Dra. Fernanda Kruger com o estetoscópio',
     ampliar: 'Ampliar foto',
     fechar: 'Fechar',
+    proxima: 'Próxima parte',
+    inicio: 'Voltar ao início',
     caminho: ['Metrô Paraíso', '220 m', 'Sala 94'],
     minutos: '3 min a pé',
     avaliacoes: [0, 5, 3],
@@ -56,6 +60,8 @@ export const textos: Record<Language, Textos> = {
     fotoAlt: 'Dr. Fernanda Kruger with a stethoscope',
     ampliar: 'Enlarge photo',
     fechar: 'Close',
+    proxima: 'Next part',
+    inicio: 'Back to top',
     caminho: ['Paraíso subway', '220 m', 'Room 94'],
     minutos: '3 min walk',
     avaliacoes: [0, 5, 3],

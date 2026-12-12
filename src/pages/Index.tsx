@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, ArrowUpRight, Info, X } from 'lucide-react';
+import { ArrowDown, ArrowRight, ArrowUpRight, Info, X } from 'lucide-react';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import ParkingList from '@/components/ParkingList';
@@ -232,6 +232,8 @@ const Index = () => {
             </dl>
           </div>
         </section>
+        {/* Para quem não tem roda no mouse: avança parte por parte e, no fim, volta ao início */}
+        <button type="button" className="h-passa" data-proxima={x.proxima} data-inicio={x.inicio} aria-label={x.proxima} hidden><ArrowDown size={22} /></button>
       </main>
 
       <Footer />

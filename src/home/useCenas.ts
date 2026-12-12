@@ -138,6 +138,37 @@ export const useCenas = (raiz: RefObject<HTMLElement>, idioma: string) => {
       const y = trilho.getBoundingClientRect().top + scrollY - topo;
       scrollTo({ top: y + (i * (trilho.offsetHeight - A)) / (quadros.length - 1), behavior: 'smooth' });
     };
+
+    const passa = um<HTMLButtonElement>('.h-passa');
+    let destino = 0, pedido = -1e4;
+    const noFim = () => scrollY + innerHeight >= document.documentElement.scrollHeight - 4;
+    const aoRolar = () => {
+      const fim = noFim();
+      passa.classList.toggle('h-fim', fim);
+      passa.setAttribute('aria-label', (fim ? passa.dataset.inicio : passa.dataset.proxima) ?? '');
+    };
+    const aoPassar = () => {
+      const modo: ScrollBehavior = menos.matches ? 'auto' : 'smooth';
+      if (noFim()) { pedido = -1e4; scrollTo({ top: 0, behavior: modo }); return; }
+      // clique seguido conta a partir de onde a rolagem anterior vai parar
+      const y = performance.now() - pedido < 700 ? Math.max(destino, scrollY) : scrollY;
+      const de = (e: Element) => e.getBoundingClientRect().top + scrollY - topo;
+      const fases = quadros.map((_, i) => (pista ? de(trilho) + (i * (trilho.offsetHeight - A)) / (quadros.length - 1) : de(quadros[i].foto.parentElement!)));
+      const secoes = [...todos('.h-mil, .h-sobre, .h-casas, .h-falas, .h-visita'), ...Array.from(document.querySelectorAll('footer'))].map(de);
+      const prox = [...fases, ...secoes].find((p) => p > y + 12) ?? Infinity;
+      const entreFases = pista && y >= fases[0] - 12 && prox <= secoes[0];
+      const cabe = innerHeight - topo;
+      // parte bem mais alta que a tela: desce quase uma tela, para não pular conteúdo
+      destino = entreFases || prox - y <= cabe * 1.2 ? prox : y + cabe * 0.85;
+      destino = Math.min(destino, document.documentElement.scrollHeight - innerHeight);
+      pedido = performance.now();
+      scrollTo({ top: destino, behavior: modo });
+    };
+    passa.hidden = false;
+    passa.addEventListener('click', aoPassar);
+    addEventListener('scroll', aoRolar, { passive: true });
+    aoRolar();
+
     const aoTocar = chips.map((c, i) => { const f = () => vai(i); c.addEventListener('click', f); return () => c.removeEventListener('click', f); });
     // teclado: ao focar um link fora da tela, leva a cena até ele
     const aoFocar = (ev: FocusEvent) => {
@@ -157,6 +188,8 @@ export const useCenas = (raiz: RefObject<HTMLElement>, idioma: string) => {
       cancelAnimationFrame(quadro);
       vigia.disconnect();
       aoTocar.forEach((f) => f());
+      passa.removeEventListener('click', aoPassar);
+      removeEventListener('scroll', aoRolar);
       palco.removeEventListener('focusin', aoFocar);
       removeEventListener('scroll', liga);
       removeEventListener('resize', mede);
