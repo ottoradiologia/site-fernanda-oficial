@@ -24,7 +24,7 @@ const Header = () => {
     { href: '/servicos', label: t.common.header.pediatricConsultation || 'Consulta Pediátrica' },
     { href: '/mil-cuidados', label: t.common.header.milCuidados || 'Programa Mil Cuidados' },
     { href: '/consulta-pre-natal', label: t.common.header.prenatalConsultation || 'Consulta Pré-Natal' },
-    { href: '/pneumologia', label: t.common.header.pneumopediatria || 'Pneumopediatria' },
+    { href: '/pneumologia', label: t.common.header.respiratorio || 'Cuidados respiratórios' },
     { href: '/consultoria-sono', label: t.common.header.sleepConsulting || 'Consultoria do Sono' },
     { href: '/servicos', label: t.common.header.viewAllServices || 'Ver Todos os Serviços' },
   ];

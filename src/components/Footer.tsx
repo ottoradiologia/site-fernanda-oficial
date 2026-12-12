@@ -87,7 +87,7 @@ const Footer = () => {
           <p className="mt-3 font-semibold text-brand-ink">Dra. Fernanda Favali Kruger</p>
           <p className="mt-1">
             Pediatra · CRM-SP 140.995 · RQE 37669<br />
-            Pneumopediatra
+            Medicina Intensiva Pediátrica · RQE 37669-1
           </p>
           <p className="mt-3 max-w-[22em]">{t.common.footer.tagline}</p>
         </div>
@@ -98,7 +98,7 @@ const Footer = () => {
             <li><Link to="/servicos" className="hover:text-brand-tealDeep">{h.pediatricConsultation || 'Consulta Pediátrica'}</Link></li>
             <li><Link to="/mil-cuidados" className="hover:text-brand-tealDeep">{h.milCuidados}</Link></li>
             <li><Link to="/consulta-pre-natal" className="hover:text-brand-tealDeep">{h.prenatalConsultation}</Link></li>
-            <li><Link to="/pneumologia" className="hover:text-brand-tealDeep">{h.pneumopediatria}</Link></li>
+            <li><Link to="/pneumologia" className="hover:text-brand-tealDeep">{h.respiratorio}</Link></li>
             <li><Link to="/consultoria-sono" className="hover:text-brand-tealDeep">{h.sleepConsulting}</Link></li>
             <li><Link to="/servicos" className="hover:text-brand-tealDeep">{h.viewAllServices}</Link></li>
           </ul>

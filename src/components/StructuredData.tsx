@@ -5,9 +5,9 @@ const StructuredData = () => {
     {
       "@context": "https://schema.org",
       "@type": "MedicalBusiness",
-      "name": "Dra. Fernanda Kruger - Pediatra e Pneumopediatra",
+      "name": "Dra. Fernanda Kruger - Pediatra",
       "image": "https://drafernandapediatra.com.br/images/hero/logo-principal.png",
-      "description": "Pediatra e Pneumopediatra no Paraíso, São Paulo. Especialista em Consultoria do Sono e Vacinação Infantil (Mil Vacinas).",
+      "description": "Pediatra no Paraíso, São Paulo. Formação em consultoria do sono e vacinação infantil na Mil Vacinas.",
       "url": "https://drafernandapediatra.com.br",
       "telephone": "+5511994077447",
       "address": {
@@ -37,7 +37,6 @@ const StructuredData = () => {
       },
       "medicalSpecialty": [
         "Pediatrician",
-        "Pediatric Pulmonologist",
         "Vaccination Service"
       ],
       "department": {
@@ -58,10 +57,9 @@ const StructuredData = () => {
       "@context": "https://schema.org",
       "@type": "Physician",
       "name": "Dra. Fernanda Kruger",
-      "jobTitle": "Pediatra e Pneumopediatra",
+      "jobTitle": "Pediatra",
       "medicalSpecialty": [
-        "Pediatrics",
-        "PediatricPulmonology"
+        "Pediatrics"
       ],
       "knowsAbout": ["Consultoria do Sono Infantil", "Vacinação", "Puericultura"],
       "worksFor": {

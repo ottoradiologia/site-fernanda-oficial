@@ -13,7 +13,7 @@ export const en: Translations = {
       faq: 'FAQ',
       scheduleAppointment: 'Schedule Appointment',
       milCuidados: 'Mil Cuidados Program',
-      pneumopediatria: 'Pediatric Pulmonology',
+      respiratorio: 'Respiratory Care',
       sleepConsulting: 'Sleep Consulting',
       prenatalConsultation: 'Prenatal Consultation',
       pediatricConsultation: 'Pediatric Consultation',
@@ -54,7 +54,7 @@ export const en: Translations = {
       about: {
         title: 'Hello! I\'m Dr. Fernanda',
         paragraph1: 'Pediatrician passionate about Children\'s Health and mother of a beautiful boy who teaches me every day about the journey of motherhood.',
-        paragraph2: 'My mission is to provide complete care, combining my training in Pediatrics, Intensive Care, and Pediatric Pulmonology with the sensitivity of someone who understands the challenges of families.',
+        paragraph2: 'My mission is to provide complete care, combining my training in Pediatrics and Pediatric Intensive Care with the sensitivity of someone who understands the challenges of families.',
         paragraph3: 'I believe that warmth and patience are fundamental!',
         paragraph4: 'I currently only attend private consultations, as this allows for more personalized and quality care, dedicating time and attention to each patient.',
         knowMyStory: 'Get to Know Me',
@@ -87,8 +87,8 @@ export const en: Translations = {
           description: 'Support during pregnancy to guide about baby care, birth preparation, and first days of life.',
         },
         service7: {
-          title: 'Pediatric Pulmonology Consultation',
-          description: 'Specialized evaluation of childhood respiratory diseases, including asthma, bronchiolitis, pneumonia, and other pulmonary conditions.',
+          title: 'Asthma, Wheezing and Cough Consultation',
+          description: 'Pediatric evaluation of childhood respiratory diseases, including asthma, bronchiolitis, pneumonia, and other pulmonary conditions.',
         },
       },
       milCuidados: {
@@ -170,7 +170,7 @@ export const en: Translations = {
         paragraph1: 'Hello! I\'m Fernanda, a pediatrician passionate about Children\'s Health!',
         paragraph2: 'Let me tell you a bit about my journey:',
         paragraph3: 'After graduating in Medicine from Universidade Sao Francisco in 2009, I decided to specialize in Pediatrics and Pediatric Intensive Care, completed in 2012 and 2014 respectively.',
-        paragraph4: 'However, I felt something was missing in my training and sought Pediatric Pulmonology, completed in 2016, as a complement to the hospital activities I was already performing.',
+        paragraph4: 'However, I felt something was missing in my training and sought in-service training in Pediatric Pulmonology, completed in 2016, as a complement to the hospital activities I was already performing.',
         paragraph5: 'In 2020 I received my greatest gift! I became a mother to a beautiful and healthy boy, who teaches me every day that Motherhood is not under our control and that warmth and patience are fundamental on this journey!',
         paragraph6: 'With the challenge of motherhood came the interest in training in one of the main demands of families with small babies: infant sleep. In 2022 I became a Baby Sleep and Routine Consultant, aiming to add quality to Pediatric care.',
         paragraph7: 'In 2025 I fulfilled the dream of having my own office, planned with much love and care, to serve everyone with the highest quality and comfort!',
@@ -182,8 +182,8 @@ export const en: Translations = {
         items: [
           'Medical degree from Universidade Sao Francisco (USF).',
           'Medical Residency in Pediatrics at Hospital Universitario Sao Francisco (HUSF), with Specialist Title from SBP and RQE 37669.',
-          'Medical Residency in Pediatric Intensive Care at Universidade Estadual de Campinas (UNICAMP).',
-          'In-Service Training Program in Pediatric Pulmonology at Universidade Estadual de Campinas (UNICAMP).',
+          'Medical Residency in Pediatric Intensive Care at Universidade Estadual de Campinas (UNICAMP), with RQE 37669-1.',
+          'In-Service Training Program in Pediatric Pulmonology at Universidade Estadual de Campinas (UNICAMP) – NOT A SPECIALIST in this field.',
           'Training in Baby Sleep and Routine at Faculdade Brasilia, taught by Dr. Ana Barbara Jannuzzi Lagoeiro.',
           'MBA in Human Immunization Management at Faculdade Focus, taught by Dr. Rafael Tavares da Hora.',
         ],
@@ -312,7 +312,7 @@ export const en: Translations = {
         professional: {
           title: 'Professional Information',
           name: 'Dr. Fernanda Favali Kruger',
-          credentials: 'CRM-SP 140.995 | RQE 37669',
+          credentials: 'CRM-SP 140.995 | RQE 37669 (Pediatrics) | RQE 37669-1 (Pediatric Intensive Care)',
         },
       },
       schedule: {
@@ -487,7 +487,7 @@ export const en: Translations = {
         title: 'Areas of Follow-up',
         description: 'The Mil Cuidados Program offers complete and personalized follow-up for children of all ages:',
         area1: { title: 'Well-Child Care', description: 'Growth and development monitoring, guidance on nutrition, sleep, and general care.' },
-        area2: { title: 'Pediatric Pulmonology', description: 'Specialized evaluation and treatment of respiratory diseases such as asthma, bronchiolitis, pneumonia, and respiratory allergies.' },
+        area2: { title: 'Respiratory Care', description: 'Evaluation and treatment of respiratory diseases such as asthma, bronchiolitis, pneumonia, and respiratory allergies.' },
         area3: { title: 'Sleep and Routine', description: 'Personalized guidance to establish healthy sleep routines and habits for the whole family.' },
         area4: { title: 'Immunization', description: 'Complete vaccination card follow-up, with vaccines included in the program according to the chosen package.' },
       },
@@ -513,14 +513,14 @@ export const en: Translations = {
     },
     pneumologia: {
       hero: {
-        title: 'Pediatric Pulmonology',
-        subtitle: 'Specialized care for your child\'s respiratory health',
-        description: 'Evaluation and treatment of childhood respiratory diseases with humanized and specialized care.',
+        title: 'Asthma, wheezing and cough',
+        subtitle: 'Pediatric care for your child\'s respiratory health',
+        description: 'Evaluation and treatment of childhood respiratory diseases with warm, unhurried care.',
       },
       consultation: {
-        title: 'Pediatric Pulmonology Consultation',
-        paragraph1: 'With training in Pediatric Pulmonology from UNICAMP, I offer specialized care for children with respiratory diseases.',
-        paragraph2: 'A pediatric pulmonology consultation is indicated for children with recurrent respiratory symptoms such as persistent cough, wheezing, shortness of breath, or who already have a diagnosis of asthma, bronchitis, or other lung conditions.',
+        title: 'Consultation for respiratory conditions',
+        paragraph1: 'I am a pediatrician (RQE 37669) and pediatric intensivist (RQE 37669-1). I also completed in-service training in Pediatric Pulmonology at UNICAMP (NOT A SPECIALIST in this field).',
+        paragraph2: 'A consultation is indicated for children with recurrent respiratory symptoms such as persistent cough, wheezing, shortness of breath, or who already have a diagnosis of asthma, bronchitis, or other lung conditions.',
         paragraph3: 'The goal is to offer an accurate diagnosis and appropriate treatment, ensuring better quality of life for the child and peace of mind for the family.',
       },
       conditions: {
@@ -542,10 +542,10 @@ export const en: Translations = {
       },
       cta: {
         title: 'Does your child need a respiratory evaluation?',
-        description: 'Contact us via WhatsApp to schedule a pediatric pulmonology consultation.',
+        description: 'Contact us via WhatsApp to schedule a consultation.',
         button: 'Schedule via WhatsApp',
-        finalTitle: 'Specialized care for respiratory health',
-        finalDescription: 'Pediatric Pulmonology offers specialized diagnosis and treatment to ensure your child breathes better and has more quality of life.',
+        finalTitle: 'Pediatric care for respiratory health',
+        finalDescription: 'Diagnosis, treatment and follow-up to help your child breathe better.',
         finalButton: 'Schedule Consultation via WhatsApp',
       },
     },

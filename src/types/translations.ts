@@ -13,7 +13,7 @@ export interface Translations {
       faq: string;
       scheduleAppointment: string;
       milCuidados?: string;
-      pneumopediatria?: string;
+      respiratorio?: string;
       sleepConsulting?: string;
       prenatalConsultation?: string;
       pediatricConsultation?: string;
